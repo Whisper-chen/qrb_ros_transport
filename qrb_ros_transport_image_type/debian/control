@@ -1,0 +1,12 @@
+Source: ros-lyrical-qrb-ros-transport-image-type
+Section: misc
+Priority: optional
+Maintainer: Peng Wang <penwang@qti.qualcomm.com>
+Build-Depends: debhelper (>= 9.0.0), ros-lyrical-ament-cmake-auto, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>, ros-lyrical-lib-mem-dmabuf, ros-lyrical-rclcpp, ros-lyrical-sensor-msgs, ros-lyrical-std-msgs
+Homepage: 
+Standards-Version: 3.9.2
+
+Package: ros-lyrical-qrb-ros-transport-image-type
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-lyrical-lib-mem-dmabuf, ros-lyrical-rclcpp, ros-lyrical-sensor-msgs, ros-lyrical-std-msgs
+Description: Type Adaption for image on Qualcomm robotics platforms

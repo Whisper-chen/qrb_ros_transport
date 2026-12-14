@@ -1,0 +1,7 @@
+ros-lyrical-qrb-ros-transport-point-cloud2-type (1.3.0resolute) resolute; urgency=high
+
+ * Debian package for qrb_ros_transport_point_cloud2_type (1.3.0 resolute)
+
+ -- Peng Wang <penwang@qti.qualcomm.com>  Wed, 04 Jun 2025 03:53:48 -0000
+
+
