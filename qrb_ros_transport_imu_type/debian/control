@@ -2,11 +2,11 @@ Source: ros-lyrical-qrb-ros-transport-imu-type
 Section: misc
 Priority: optional
 Maintainer: Peng Wang <penwang@qti.qualcomm.com>
-Build-Depends: debhelper (>= 9.0.0), ros-lyrical-ament-cmake-auto, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>, ros-lyrical-qrb-sensor-client, ros-lyrical-rclcpp, ros-lyrical-sensor-msgs, ros-lyrical-std-msgs
+Build-Depends: debhelper (>= 9.0.0), ros-lyrical-ament-cmake-auto, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>, ros-lyrical-rclcpp, ros-lyrical-sensor-msgs, ros-lyrical-std-msgs
 Homepage: 
 Standards-Version: 3.9.2
 
 Package: ros-lyrical-qrb-ros-transport-imu-type
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}, ros-lyrical-qrb-sensor-client, ros-lyrical-rclcpp, ros-lyrical-sensor-msgs, ros-lyrical-std-msgs
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-lyrical-rclcpp, ros-lyrical-sensor-msgs, ros-lyrical-std-msgs
 Description: Type Adaption for IMU on Qualcomm robotics platforms
