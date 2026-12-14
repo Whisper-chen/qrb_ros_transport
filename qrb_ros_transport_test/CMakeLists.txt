@@ -17,8 +17,8 @@ macro(add_test_component component_name class_name)
   ament_auto_add_library(${PROJECT_NAME}_${component_name}_component SHARED
     src/${component_name}.cpp
   )
-  ament_target_dependencies(${PROJECT_NAME}_${component_name}_component
-    rclcpp_components
+  target_link_libraries(${PROJECT_NAME}_${component_name}_component
+    rclcpp_components::component
   )
   rclcpp_components_register_nodes(${PROJECT_NAME}_${component_name}_component
     ${class_name}
